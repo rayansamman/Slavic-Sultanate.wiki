@@ -4,12 +4,12 @@ A justice system that is focused on crime prevention via complex algorithms that
 
 ### Video: Immersive montage consisting of different sci-fi movies 
 
-## Video - Georgy
+Video - Georgy
 
 ### Guidance ethics approach
 
-## Stage 1 - Rayan, Lucas
+Stage 1 - Rayan, Lucas
 
-## Stage 2 - Kaloyan
+Stage 2 - Kaloyan
 
-## Stage 3 - Alisiia
+Stage 3 - Alisiia
