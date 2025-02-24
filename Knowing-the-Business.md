@@ -1,15 +1,13 @@
 ### Report
 
-* Chapter 1
+* Chapter 1 - Alisiia
 
-* Chapter 2
+* Chapter 2 - Rayan 
 
-* Chapter 3
+* Chapter 3 - Kaloyap
 
-* Chapter 4
+* Chapter 4 - Lukasz
 
-* Chapter 5
+* Chapter 5 - Georgy
 
-* Chapter 6
-
-* Chapter 7
+* Chapter 6 - Alisiia
