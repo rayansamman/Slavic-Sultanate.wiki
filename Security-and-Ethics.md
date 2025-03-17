@@ -12,6 +12,6 @@ Include something about mass surveillance, distrust in the justice system.
 
 * Stage 1 - Rayan, Lucas
 
-* Stage 2 - Kaloyan
+* Stage 2 - Kaloyan, Georgy 
 
 * Stage 3 - Alisiia
