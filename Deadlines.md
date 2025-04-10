@@ -1,5 +1,4 @@
-30th March - Iteration 3
 
-30th March - KTB report
+21th April (preferable earlier)- KTB report
 
-6th April - all iterations with implemented feedback
+20th April - all iterations with implemented feedback
